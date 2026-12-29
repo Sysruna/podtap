@@ -1,0 +1,30 @@
+{
+  "name": "podtap",
+  "service_urn": "urn:x-sysruna:service:podtap:v1",
+  "version": "0.2.2",
+  "contracts_version": "0.2.2",
+  "mcp_protocol_version": "2026-07-28",
+  "status": "public",
+  "layer": "settlement",
+  "repository": "https://github.com/Sysruna/podtap",
+  "license": "Apache-2.0",
+  "summary": "Mini-app capability manifest validator (workerd/quickjs-ng/wasmtime) and non-custodial checkout intent bridge (UCP/AP2/x402/PortOne V2) with MCP 2026-07-28.",
+  "interfaces": [
+    "http",
+    "mcp"
+  ],
+  "healthPath": "/health",
+  "readyPath": "/ready",
+  "llmsPath": "/llms.txt",
+  "mcpEndpoint": "/mcp",
+  "authModes": [
+    "bearer",
+    "none"
+  ],
+  "mcpTools": [
+    "podtap_validate_miniapp",
+    "podtap_register_miniapp",
+    "podtap_checkout_intent"
+  ],
+  "homepage": "https://www.sysruna.com/oss/podtap"
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sysruna-podtap"
+version = "0.2.2"
+description = "Mini-app capability manifest validator (workerd/quickjs-ng/wasmtime) and non-custodial checkout intent bridge (UCP/AP2/x402/PortOne V2) with MCP 2026-07-28."
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+podtap = "podtap.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["podtap*"]

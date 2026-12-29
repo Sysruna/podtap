@@ -1,0 +1,16 @@
+# podtap
+
+> Mini-app capability manifest validator (workerd/quickjs-ng/wasmtime) and non-custodial checkout intent bridge (UCP/AP2/x402/PortOne V2) with MCP 2026-07-28.
+
+## Endpoints
+- `GET /health` · `GET /ready`: Liveness and readiness probes
+- `GET /.well-known/sysruna-service.json`: Service manifest (`contracts_version: 0.2.2`, `layer: settlement`)
+- `GET /.well-known/oauth-protected-resource`: MCP `2026-07-28` protected resource metadata
+- `POST /mcp`: Stateless JSON-RPC 2.0 MCP server (`initialize`, `server/discover`, `tools/list`, `tools/call`)
+- MCP tools: `podtap_validate_miniapp`, `podtap_register_miniapp`, `podtap_checkout_intent`
+
+## Verification & Governance
+- Contracts: `python3 tools/verify_contracts.py` (`0.2.2`)
+- License gate: `python3 tools/verify_license_zones.py` (Apache-2.0 core, Four-Zone firewall)
+- Unit tests: `python3 -m unittest discover -s tests -v`
+- Guide: [`AGENTS.md`](./AGENTS.md) · Repo: `https://github.com/Sysruna/podtap`
